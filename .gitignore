@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+*.local
+面试demo原始要求.txt
+raw ideas.txt
+research-report.md
+.trae
+.claude/
+*.mp4
